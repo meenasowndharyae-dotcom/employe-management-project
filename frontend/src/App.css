@@ -1,0 +1,1192 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6fb;
+}
+
+/* Navbar */
+
+.navbar {
+  height: 70px;
+  background: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 25px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  position: relative;
+  z-index: 10;
+}
+
+.nav-left,
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.nav-left h2 {
+  font-size: 20px;
+  color: #263b80;
+}
+
+.menu-icon,
+.nav-icon {
+  cursor: pointer;
+  color: #333;
+}
+
+/* Sidebar */
+
+.sidebar {
+  position: fixed;
+  top: 70px;
+  left: 0px;
+  width: 260px;
+  height: calc(100vh-70px);
+  background: #263b80;
+  color: white;
+  padding: 20px;
+
+}
+
+.sidebar.show {
+  left: 0;
+}
+
+.sidebar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.sidebar-header h2 {
+  font-size: 25px;
+}
+
+.close-icon {
+  cursor: pointer;
+}
+
+.sidebar ul {
+  list-style: none;
+}
+
+.sidebar ul li {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 14px 10px;
+  cursor: pointer;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+.sidebar ul li:hover {
+  background: #4059a5;
+}
+
+.logout {
+  position: absolute;
+  bottom: 25px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  cursor: pointer;
+  padding: 10px;
+}
+
+/* Main Content */
+
+.main-content {
+  padding: 30px;
+  margin-left: 260px;
+}
+
+.main-content h1 {
+  color: #263b80;
+  margin-bottom: 10px;
+}
+
+/*dashbord */
+
+.dashboard {
+  padding: 20px;
+}
+
+.dashboard h2 {
+  font-size: 26px;
+  color: #263b80;
+  margin-bottom: 10px;
+}
+
+.dashboard p {
+  color: #777;
+  font-size: 15px;
+}
+
+.dashboard-cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.card svg {
+  width: 30px;
+  height: 30px;
+  color: #263b80;
+  margin-bottom: 15px;
+}
+
+.card h3 {
+  font-size: 15px;
+  color: #777;
+  margin-bottom: 10px;
+}
+
+.card h2 {
+  font-size: 25px;
+  color: #263b80;
+}
+
+.recent-employees {
+  background: white;
+  padding: 25px;
+  margin-top: 30px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  overflow-x: auto;
+}
+
+.recent-employees h2 {
+  color: #263b80;
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+.recent-employees table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.recent-employees th,
+.recent-employees td {
+  padding: 15px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+  font-size: 14px;
+}
+
+.recent-employees th {
+  background: #f4f6fb;
+  color: #263b80;
+}
+
+.recent-employees td {
+  color: #555;
+}
+
+.department-summary {
+  background: white;
+  padding: 25px;
+  margin-top: 30px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.department-summary h2 {
+  color: #263b80;
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+.department-list {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+}
+
+.department-item {
+  background: #f4f6fb;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.department-item h3 {
+  color: #263b80;
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.department-item p {
+  color: #777;
+  font-size: 14px;
+}
+
+.leave-summary {
+  background: white;
+  padding: 25px;
+  margin-top: 30px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.leave-summary h2 {
+  color: #263b80;
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+.leave-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.leave-item {
+  background: #f4f6fb;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.leave-item h3 {
+  color: #777;
+  font-size: 15px;
+  margin-bottom: 10px;
+}
+
+.leave-item h2 {
+  color: #263b80;
+  font-size: 25px;
+}
+
+
+.task-summary {
+  background: white;
+  padding: 25px;
+  margin-top: 30px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.task-summary h2 {
+  color: #263b80;
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+.task-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.task-item {
+  background: #f4f6fb;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.task-item h3 {
+  color: #777;
+  font-size: 15px;
+  margin-bottom: 10px;
+}
+
+.task-item h2 {
+  color: #263b80;
+  font-size: 25px;
+}
+.attendance-summary {
+  background: white;
+  padding: 25px;
+  margin-top: 30px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.attendance-summary h2 {
+  color: #263b80;
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+.attendance-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.attendance-item {
+  background: #f4f6fb;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.attendance-item h3 {
+  color: #777;
+  font-size: 15px;
+  margin-bottom: 10px;
+}
+
+.attendance-item h2 {
+  color: #263b80;
+  font-size: 25px;
+}
+.salary-summary {
+  background: white;
+  padding: 25px;
+  margin-top: 30px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.salary-summary h2 {
+  color: #263b80;
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+.salary-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.salary-item {
+  background: #f4f6fb;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.salary-item h3 {
+  color: #777;
+  font-size: 15px;
+  margin-bottom: 10px;
+}
+
+.salary-item h2 {
+  color: #263b80;
+  font-size: 25px;
+}
+
+.performance-summary {
+  background: white;
+  padding: 25px;
+  margin-top: 30px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.performance-summary h2 {
+  color: #263b80;
+  margin-bottom: 20px;
+}
+
+.performance-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.performance-item {
+  background: #f4f6fb;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.performance-item h3 {
+  color: #777;
+  margin-bottom: 10px;
+}
+
+.performance-item h2 {
+  color: #263b80;
+}
+/* Dashboard Background Colors */
+
+.dashboard {
+  background: #eef1ff;
+}
+
+.card:nth-child(1) {
+  background: #e3edff;
+}
+
+.card:nth-child(2) {
+  background: #e0f5ed;
+}
+
+.card:nth-child(3) {
+  background: #ffe8e8;
+}
+
+.card:nth-child(4) {
+  background: #f1e8ff;
+}
+
+/* Dashboard Sections */
+
+.recent-employees,
+.department-summary,
+.leave-summary,
+.task-summary,
+.attendance-summary,
+.salary-summary,
+.performance-summary {
+  background: #ffffff;
+  border: 1px solid #e0e5f5;
+}
+
+/* Summary Items */
+
+.department-item {
+  background: #E8F0F5;
+}
+
+.leave-item {
+  background: #F7EAF0;
+}
+
+.task-item {
+  background: #EAF3EC;
+}
+
+.attendance-item {
+  background: #F5EFE5;
+}
+
+.salary-item {
+  background: #E9EFF8;
+}
+
+.performance-item {
+  background: #F3EDF8;
+}
+
+.performance-item h2 {
+  color: #8064A2;
+}
+
+.performance-item h3 {
+  color: #665477;
+}
+
+/* Dashboard Sections */
+
+.recent-employees {
+  background: #EDF3F8;
+}
+
+.department-summary {
+  background: #F0EFF8;
+}
+
+.leave-summary {
+  background: #F8EEF2;
+}
+
+.task-summary {
+  background: #EDF5EF;
+}
+
+.attendance-summary {
+  background: #F7F1E8;
+}
+
+.salary-summary {
+  background: #EDF3F7;
+}
+
+.performance-summary {
+  background: #F3EFF7;
+}
+
+/* Dashboard Background */
+.dashboard {
+  background: #f7f8fc;
+}
+
+/* Top Cards */
+.card:nth-child(1) {
+  background: #e8edf8;
+}
+
+.card:nth-child(2) {
+  background: #e8f1ed;
+}
+
+.card:nth-child(3) {
+  background: #f5e9e9;
+}
+
+.card:nth-child(4) {
+  background: #eeeaf5;
+}
+
+/* Recent Employees */
+.recent-employees {
+  background: #f0f2f8;
+  border: 1px solid #e2e5ef;
+}
+
+.recent-employees table th {
+  background: #e5e9f3;
+  color: #34466f;
+}
+
+.recent-employees table td {
+  background: #f8f9fc;
+}
+
+/*department css*/
+/* Departments Page */
+
+.departments {
+  padding: 10px;
+}
+
+.departments h2 {
+  color: #263b80;
+  font-size: 25px;
+  margin-bottom: 10px;
+}
+
+.departments p {
+  color: #777;
+}
+
+.department-cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  margin-top: 25px;
+}
+
+.department-card {
+  background: #eaf0f8;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.department-card h3 {
+  color: #34466f;
+  margin-bottom: 12px;
+}
+
+.department-card p {
+  color: #667085;
+}
+
+/* Leave Management Page */
+
+.leave-page {
+  padding: 10px;
+}
+
+.leave-page h2 {
+  color: #263b80;
+  font-size: 25px;
+  margin-bottom: 10px;
+}
+
+.leave-page p {
+  color: #777;
+  margin-bottom: 25px;
+}
+
+.leave-page table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.leave-page th,
+.leave-page td {
+  padding: 16px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+
+.leave-page th {
+  background: #e9edf6;
+  color: #34466f;
+}
+
+.leave-page td {
+  color: #555;
+}
+
+/* Leave Management */
+
+.leave-page {
+  padding: 10px;
+}
+
+.leave-header h2 {
+  color: #34466f;
+  font-size: 25px;
+  margin-bottom: 8px;
+}
+
+.leave-header p {
+  color: #777;
+  margin-bottom: 25px;
+}
+
+.leave-container {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 20px;
+  align-items: start;
+}
+
+.apply-leave,
+.leave-requests {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.apply-leave h3,
+.leave-requests h3 {
+  color: #34466f;
+  margin-bottom: 20px;
+}
+
+.apply-leave label {
+  display: block;
+  margin-bottom: 7px;
+  margin-top: 15px;
+  color: #444;
+  font-weight: 600;
+}
+
+.apply-leave input,
+.apply-leave select,
+.apply-leave textarea {
+  width: 100%;
+  padding: 11px;
+  border: 1px solid #d9deea;
+  border-radius: 7px;
+  outline: none;
+  font-size: 14px;
+  background: #fafbfe;
+}
+
+.apply-leave textarea {
+  height: 90px;
+  resize: none;
+}
+
+.apply-leave button {
+  width: 100%;
+  margin-top: 20px;
+  padding: 12px;
+  border: none;
+  border-radius: 7px;
+  background: #7186b5;
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.apply-leave button:hover {
+  background: #536b9e;
+}
+
+.leave-requests table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+.leave-requests th,
+.leave-requests td {
+  padding: 13px 10px;
+  text-align: left;
+  border-bottom: 1px solid #e8eaf0;
+  font-size: 13px;
+}
+
+.leave-requests th {
+  background: #edf1f8;
+  color: #34466f;
+}
+
+.leave-requests td {
+  color: #666;
+  background: #fafbfe;
+}
+
+.department-container {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 20px;
+  align-items: start;
+  margin-top: 25px;
+}
+
+.add-department,
+.department-list {
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.add-department h3,
+.department-list h3 {
+  color: #34466f;
+  margin-bottom: 20px;
+}
+.add-department label {
+  display: block;
+  margin: 15px 0 8px;
+  font-weight: 600;
+  color: #444;
+}
+
+.add-department input,
+.add-department select,
+.add-department textarea {
+  width: 100%;
+  padding: 11px;
+  border: 1px solid #d8dce8;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+}
+
+.add-department textarea {
+  height: 90px;
+  resize: vertical;
+}
+
+.add-department input:focus,
+.add-department select:focus,
+.add-department textarea:focus {
+  border-color: #8495d5;
+}
+
+.add-department button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 20px;
+  background: #7889c9;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.add-department button:hover {
+  background: #6275b8;
+}
+
+.department-list table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+.department-list th,
+.department-list td {
+  padding: 13px 10px;
+  text-align: left;
+  border-bottom: 1px solid #e5e7ef;
+  font-size: 14px;
+}
+
+.department-list th {
+  background: #eef0fa;
+  color: #34466f;
+  font-weight: 600;
+}
+
+.department-list td {
+  color: #555;
+}
+
+.sidebar {
+  position: fixed;
+  top: 70px;
+  left: 0;
+  width: 260px;
+  height: calc(100vh - 70px);
+  background: #263b80;
+  color: white;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+
+.sidebar ul {
+  overflow-y: hidden;
+  
+}
+
+.sidebar ul li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 10px;
+  cursor: pointer;
+  margin-bottom: 2px;
+}
+
+.sidebar ul li svg,
+.logout svg {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+
+.logout {
+  flex-shrink: 0;
+  padding: 15px 20px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+}
+
+.sidebar ul {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+}
+
+.logout {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px 20px;
+  margin-top: auto;
+  color: white;
+}
+
+.logout {
+  position: static;
+  margin-top: auto;
+  flex-shrink: 0;
+  color: white;
+  padding: 15px 20px;
+}
+/* Task Management */
+
+.task-page {
+  padding: 10px;
+}
+
+.task-header h2 {
+  color: #34466f;
+  font-size: 25px;
+  margin-bottom: 8px;
+}
+
+.task-header p {
+  color: #777;
+  margin-bottom: 25px;
+}
+
+.task-container {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 20px;
+  align-items: start;
+}
+
+.task-form,
+.task-list {
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.task-form h3,
+.task-list h3 {
+  color: #34466f;
+  margin-bottom: 20px;
+}
+
+.task-form label {
+  display: block;
+  margin: 15px 0 8px;
+  font-weight: 600;
+  color: #444;
+}
+
+.task-form input,
+.task-form select {
+  width: 100%;
+  padding: 11px;
+  border: 1px solid #d8dce8;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+}
+
+.task-form input:focus,
+.task-form select:focus {
+  border-color: #8495d5;
+}
+
+.task-form button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 20px;
+  background: #7889c9;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.task-form button:hover {
+  background: #6275b8;
+}
+
+.task-list table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+.task-list th,
+.task-list td {
+  padding: 13px 10px;
+  text-align: left;
+  border-bottom: 1px solid #e5e7ef;
+  font-size: 14px;
+}
+
+.task-list th {
+  background: #eef0fa;
+  color: #34466f;
+}
+
+.task-list td {
+  color: #555;
+}
+
+/* Reports Page */
+
+.reports-page {
+  padding: 10px;
+}
+
+.reports-header h2 {
+  color: #34466f;
+  font-size: 25px;
+  margin-bottom: 8px;
+}
+
+.reports-header p {
+  color: #777;
+  margin-bottom: 25px;
+}
+
+/* Report Tabs */
+
+.report-tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  background: white;
+  padding: 12px;
+  border-radius: 10px;
+}
+
+.report-tabs button {
+  padding: 11px 20px;
+  border: none;
+  border-radius: 6px;
+  background: #edf0fa;
+  color: #34466f;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.report-tabs button.active {
+  background: #7186c1;
+  color: white;
+}
+
+/* Report Cards */
+
+.report-cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.report-card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  min-height: 250px;
+}
+
+.report-card h3 {
+  color: #34466f;
+  margin-bottom: 25px;
+  font-size: 17px;
+}
+
+/* Pie Chart */
+
+.pie-chart {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  background: conic-gradient(
+    #3980e8 0% 70%,
+    #f5a044 70% 100%
+  );
+  margin: 0 auto 15px;
+}
+
+.chart-legend {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  font-size: 13px;
+  color: #444;
+}
+
+/* Bar Chart */
+
+.bar-chart {
+  height: 180px;
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-end;
+  border-bottom: 1px solid #ddd;
+  padding: 10px;
+}
+
+.bar-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  height: 100%;
+  justify-content: flex-end;
+}
+
+.bar-item span {
+  color: #34466f;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.bar {
+  width: 40px;
+  border-radius: 5px 5px 0 0;
+  background: #3980e8;
+}
+
+.present-bar {
+  height: 100px;
+}
+
+.absent-bar {
+  height: 35px;
+}
+
+.halfday-bar {
+  height: 20px;
+}
+
+.bar-item p {
+  font-size: 12px;
+  color: #555;
+}
+
+.report-summary {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.report-summary-card {
+  background: white;
+  padding: 22px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.report-summary-card h3 {
+  color: #777;
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+.report-summary-card h2 {
+  color: #34466f;
+  font-size: 25px;
+}
+
+/* Add Employee Form */
+
+.recent-employees form {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.recent-employees form input,
+.recent-employees form select {
+  padding: 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  outline: none;
+  font-size: 14px;
+}
+
+.recent-employees form input:focus,
+.recent-employees form select:focus {
+  border-color: #304780;
+}
+
+.recent-employees form button {
+  padding: 12px;
+  background-color: #304780;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.recent-employees form button:hover {
+  background-color: #243765;
+}
